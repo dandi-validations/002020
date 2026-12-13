@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 129
+By severity:
+  INFO: 129
+By validator:
+  dandi: 129
+By standard:
+  DANDI-LAYOUT: 129
