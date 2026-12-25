@@ -1,0 +1,158 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:10:51,737 [    INFO] Validating 129 files
+2026-12-25 14:11:00,537 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:01,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:01,263 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:01,444 [    INFO] [1/129] sub-19880/sub-19880_ses-19880-240302_ecephys.nwb: OK
+2026-12-25 14:11:02,022 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:02,019 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:02,069 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:02,117 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:02,213 [    INFO] [2/129] sub-19880/sub-19880_ses-19880-240322_ecephys.nwb: OK
+2026-12-25 14:11:02,319 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:11:02,427 [    INFO] [3/129] sub-19880/sub-19880_ses-19880-240331_ecephys.nwb: OK
+2026-12-25 14:11:02,843 [    INFO] [4/129] sub-19880/sub-19880_ses-19880-240314_ecephys.nwb: OK
+2026-12-25 14:11:02,921 [    INFO] [5/129] sub-19880/sub-19880_ses-19880-240319_ecephys.nwb: OK
+2026-12-25 14:11:03,118 [    INFO] [6/129] sub-19880/sub-19880_ses-19880-240305_ecephys.nwb: OK
+2026-12-25 14:11:03,153 [    INFO] [7/129] sub-19880/sub-19880_ses-19880-240315_ecephys.nwb: OK
+2026-12-25 14:11:03,231 [    INFO] [8/129] sub-19880/sub-19880_ses-19880-240309_ecephys.nwb: OK
+2026-12-25 14:11:03,924 [    INFO] [9/129] sub-19880/sub-19880_ses-19880-240310_ecephys.nwb: OK
+2026-12-25 14:11:04,985 [    INFO] [10/129] sub-19880/sub-19880_ses-19880-240304_ecephys.nwb: OK
+2026-12-25 14:11:05,018 [    INFO] [11/129] sub-19880/sub-19880_ses-19880-240330_ecephys.nwb: OK
+2026-12-25 14:11:05,040 [    INFO] [12/129] sub-19880/sub-19880_ses-19880-240313_ecephys.nwb: OK
+2026-12-25 14:11:05,463 [    INFO] [13/129] sub-19880/sub-19880_ses-19880-240327_ecephys.nwb: OK
+2026-12-25 14:11:05,643 [    INFO] [14/129] sub-19880/sub-19880_ses-19880-240228_ecephys.nwb: OK
+2026-12-25 14:11:05,999 [    INFO] [15/129] sub-19880/sub-19880_ses-19880-240317_ecephys.nwb: OK
+2026-12-25 14:11:06,168 [    INFO] [16/129] sub-19880/sub-19880_ses-19880-240324_ecephys.nwb: OK
+2026-12-25 14:11:06,327 [    INFO] [17/129] sub-19880/sub-19880_ses-19880-240311_ecephys.nwb: OK
+2026-12-25 14:11:07,580 [    INFO] [18/129] sub-19880/sub-19880_ses-19880-240316_ecephys.nwb: OK
+2026-12-25 14:11:07,799 [    INFO] [19/129] sub-19880/sub-19880_ses-19880-240303_ecephys.nwb: OK
+2026-12-25 14:11:08,069 [    INFO] [20/129] sub-19880/sub-19880_ses-19880-240329_ecephys.nwb: OK
+2026-12-25 14:11:08,101 [    INFO] [21/129] sub-19880/sub-19880_ses-19880-240301_ecephys.nwb: OK
+2026-12-25 14:11:08,239 [    INFO] [22/129] sub-19880/sub-19880_ses-19880-240325_ecephys.nwb: OK
+2026-12-25 14:11:08,849 [    INFO] [23/129] sub-19880/sub-19880_ses-19880-240308_ecephys.nwb: OK
+2026-12-25 14:11:09,256 [    INFO] [24/129] sub-19880/sub-19880_ses-19880-240328_ecephys.nwb: OK
+2026-12-25 14:11:09,439 [    INFO] [25/129] sub-19880/sub-19880_ses-19880-240306_ecephys.nwb: OK
+2026-12-25 14:11:10,124 [    INFO] [26/129] sub-19880/sub-19880_ses-19880-240318_ecephys.nwb: OK
+2026-12-25 14:11:10,555 [    INFO] [27/129] sub-19880/sub-19880_ses-19880-240321_ecephys.nwb: OK
+2026-12-25 14:11:10,558 [    INFO] [28/129] sub-19880/sub-19880_ses-19880-240326_ecephys.nwb: OK
+2026-12-25 14:11:10,793 [    INFO] [29/129] sub-19880/sub-19880_ses-19880-240320_ecephys.nwb: OK
+2026-12-25 14:11:10,902 [    INFO] [30/129] sub-23311/sub-23311_ses-23311-240526_ecephys.nwb: OK
+2026-12-25 14:11:11,024 [    INFO] [31/129] sub-19880/sub-19880_ses-19880-240307_ecephys.nwb: OK
+2026-12-25 14:11:11,858 [    INFO] [32/129] sub-23311/sub-23311_ses-23311-240521_ecephys.nwb: OK
+2026-12-25 14:11:12,102 [    INFO] [33/129] sub-23311/sub-23311_ses-23311-240520_ecephys.nwb: OK
+2026-12-25 14:11:12,842 [    INFO] [34/129] sub-23311/sub-23311_ses-23311-240518_ecephys.nwb: OK
+2026-12-25 14:11:12,930 [    INFO] [35/129] sub-23311/sub-23311_ses-23311-240528_ecephys.nwb: OK
+2026-12-25 14:11:13,191 [    INFO] [36/129] sub-23311/sub-23311_ses-23311-240603_ecephys.nwb: OK
+2026-12-25 14:11:13,208 [    INFO] [37/129] sub-23311/sub-23311_ses-23311-240601_ecephys.nwb: OK
+2026-12-25 14:11:13,358 [    INFO] [38/129] sub-23311/sub-23311_ses-23311-240525_ecephys.nwb: OK
+2026-12-25 14:11:13,423 [    INFO] [39/129] sub-23311/sub-23311_ses-23311-240527_ecephys.nwb: OK
+2026-12-25 14:11:14,415 [    INFO] [40/129] sub-23311/sub-23311_ses-23311-240530_ecephys.nwb: OK
+2026-12-25 14:11:14,808 [    INFO] [41/129] sub-23311/sub-23311_ses-23311-240516_ecephys.nwb: OK
+2026-12-25 14:11:15,502 [    INFO] [42/129] sub-23311/sub-23311_ses-23311-240519_ecephys.nwb: OK
+2026-12-25 14:11:15,681 [    INFO] [43/129] sub-23311/sub-23311_ses-23311-240522_ecephys.nwb: OK
+2026-12-25 14:11:15,774 [    INFO] [44/129] sub-23311/sub-23311_ses-23311-240524_ecephys.nwb: OK
+2026-12-25 14:11:16,007 [    INFO] [45/129] sub-23311/sub-23311_ses-23311-240602_ecephys.nwb: OK
+2026-12-25 14:11:16,169 [    INFO] [46/129] sub-23311/sub-23311_ses-23311-240529_ecephys.nwb: OK
+2026-12-25 14:11:16,323 [    INFO] [47/129] sub-23311/sub-23311_ses-23311-240517_ecephys.nwb: OK
+2026-12-25 14:11:17,129 [    INFO] [48/129] sub-23311/sub-23311_ses-23311-240531_ecephys.nwb: OK
+2026-12-25 14:11:17,659 [    INFO] [49/129] sub-23312/sub-23312_ses-23312-240424_ecephys.nwb: OK
+2026-12-25 14:11:18,330 [    INFO] [50/129] sub-23312/sub-23312_ses-23312-240506_ecephys.nwb: OK
+2026-12-25 14:11:18,467 [    INFO] [51/129] sub-23312/sub-23312_ses-23312-240423_ecephys.nwb: OK
+2026-12-25 14:11:18,587 [    INFO] [52/129] sub-23312/sub-23312_ses-23312-240429_ecephys.nwb: OK
+2026-12-25 14:11:18,817 [    INFO] [53/129] sub-23312/sub-23312_ses-23312-240508_ecephys.nwb: OK
+2026-12-25 14:11:19,096 [    INFO] [54/129] sub-23312/sub-23312_ses-23312-240501_ecephys.nwb: OK
+2026-12-25 14:11:19,202 [    INFO] [55/129] sub-23312/sub-23312_ses-23312-240430_ecephys.nwb: OK
+2026-12-25 14:11:19,609 [    INFO] [56/129] sub-23312/sub-23312_ses-23312-240426_ecephys.nwb: OK
+2026-12-25 14:11:20,544 [    INFO] [57/129] sub-23312/sub-23312_ses-23312-240513_ecephys.nwb: OK
+2026-12-25 14:11:20,750 [    INFO] [58/129] sub-23312/sub-23312_ses-23312-240510_ecephys.nwb: OK
+2026-12-25 14:11:21,605 [    INFO] [59/129] sub-23312/sub-23312_ses-23312-240419_ecephys.nwb: OK
+2026-12-25 14:11:21,637 [    INFO] [60/129] sub-23312/sub-23312_ses-23312-240504_ecephys.nwb: OK
+2026-12-25 14:11:21,897 [    INFO] [61/129] sub-23312/sub-23312_ses-23312-240507_ecephys.nwb: OK
+2026-12-25 14:11:21,954 [    INFO] [62/129] sub-23312/sub-23312_ses-23312-240425_ecephys.nwb: OK
+2026-12-25 14:11:22,045 [    INFO] [63/129] sub-23312/sub-23312_ses-23312-240428_ecephys.nwb: OK
+2026-12-25 14:11:22,247 [    INFO] [64/129] sub-23312/sub-23312_ses-23312-240503_ecephys.nwb: OK
+2026-12-25 14:11:23,645 [    INFO] [65/129] sub-23312/sub-23312_ses-23312-240427_ecephys.nwb: OK
+2026-12-25 14:11:23,802 [    INFO] [66/129] sub-23312/sub-23312_ses-23312-240511_ecephys.nwb: OK
+2026-12-25 14:11:24,490 [    INFO] [67/129] sub-23312/sub-23312_ses-23312-240418_ecephys.nwb: OK
+2026-12-25 14:11:24,800 [    INFO] [68/129] sub-23312/sub-23312_ses-23312-240505_ecephys.nwb: OK
+2026-12-25 14:11:25,254 [    INFO] [69/129] sub-23312/sub-23312_ses-23312-240509_ecephys.nwb: OK
+2026-12-25 14:11:25,476 [    INFO] [70/129] sub-23302/sub-23302_ses-23302-240628_ecephys.nwb: OK
+2026-12-25 14:11:25,533 [    INFO] [71/129] sub-23312/sub-23312_ses-23312-240512_ecephys.nwb: OK
+2026-12-25 14:11:25,660 [    INFO] [72/129] sub-23302/sub-23302_ses-23302-240702_ecephys.nwb: OK
+2026-12-25 14:11:26,381 [    INFO] [73/129] sub-23302/sub-23302_ses-23302-240629_ecephys.nwb: OK
+2026-12-25 14:11:26,586 [    INFO] [74/129] sub-23302/sub-23302_ses-23302-240630_ecephys.nwb: OK
+2026-12-25 14:11:26,998 [    INFO] [75/129] sub-23302/sub-23302_ses-23302-240706_ecephys.nwb: OK
+2026-12-25 14:11:27,377 [    INFO] [76/129] sub-23302/sub-23302_ses-23302-240621_ecephys.nwb: OK
+2026-12-25 14:11:27,489 [    INFO] [77/129] sub-23302/sub-23302_ses-23302-240619_ecephys.nwb: OK
+2026-12-25 14:11:27,725 [    INFO] [78/129] sub-23302/sub-23302_ses-23302-240705_ecephys.nwb: OK
+2026-12-25 14:11:28,146 [    INFO] [79/129] sub-23302/sub-23302_ses-23302-240701_ecephys.nwb: OK
+2026-12-25 14:11:28,211 [    INFO] [80/129] sub-23302/sub-23302_ses-23302-240625_ecephys.nwb: OK
+2026-12-25 14:11:28,782 [    INFO] [81/129] sub-23302/sub-23302_ses-23302-240704_ecephys.nwb: OK
+2026-12-25 14:11:29,030 [    INFO] [82/129] sub-23302/sub-23302_ses-23302-240622_ecephys.nwb: OK
+2026-12-25 14:11:29,461 [    INFO] [83/129] sub-23302/sub-23302_ses-23302-240623_ecephys.nwb: OK
+2026-12-25 14:11:29,915 [    INFO] [84/129] sub-23302/sub-23302_ses-23302-240626_ecephys.nwb: OK
+2026-12-25 14:11:29,963 [    INFO] [85/129] sub-23302/sub-23302_ses-23302-240627_ecephys.nwb: OK
+2026-12-25 14:11:30,401 [    INFO] [86/129] sub-23302/sub-23302_ses-23302-240624_ecephys.nwb: OK
+2026-12-25 14:11:30,514 [    INFO] [87/129] sub-23317/sub-23317_ses-23317-240619_ecephys.nwb: OK
+2026-12-25 14:11:31,020 [    INFO] [88/129] sub-23317/sub-23317_ses-23317-240617_ecephys.nwb: OK
+2026-12-25 14:11:31,241 [    INFO] [89/129] sub-23317/sub-23317_ses-23317-240608_ecephys.nwb: OK
+2026-12-25 14:11:31,436 [    INFO] [90/129] sub-23317/sub-23317_ses-23317-240609_ecephys.nwb: OK
+2026-12-25 14:11:31,860 [    INFO] [91/129] sub-23317/sub-23317_ses-23317-240613_ecephys.nwb: OK
+2026-12-25 14:11:32,399 [    INFO] [92/129] sub-23317/sub-23317_ses-23317-240605_ecephys.nwb: OK
+2026-12-25 14:11:32,563 [    INFO] [93/129] sub-23317/sub-23317_ses-23317-240615_ecephys.nwb: OK
+2026-12-25 14:11:32,774 [    INFO] [94/129] sub-23317/sub-23317_ses-23317-240611_ecephys.nwb: OK
+2026-12-25 14:11:33,237 [    INFO] [95/129] sub-23317/sub-23317_ses-23317-240606_ecephys.nwb: OK
+2026-12-25 14:11:33,993 [    INFO] [96/129] sub-23317/sub-23317_ses-23317-240607_ecephys.nwb: OK
+2026-12-25 14:11:34,162 [    INFO] [97/129] sub-23317/sub-23317_ses-23317-240616_ecephys.nwb: OK
+2026-12-25 14:11:34,332 [    INFO] [98/129] sub-23317/sub-23317_ses-23317-240618_ecephys.nwb: OK
+2026-12-25 14:11:34,571 [    INFO] [99/129] sub-23317/sub-23317_ses-23317-240614_ecephys.nwb: OK
+2026-12-25 14:11:35,165 [    INFO] [100/129] sub-23317/sub-23317_ses-23317-240620_ecephys.nwb: OK
+2026-12-25 14:11:35,280 [    INFO] [101/129] sub-23317/sub-23317_ses-23317-240612_ecephys.nwb: OK
+2026-12-25 14:11:35,509 [    INFO] [102/129] sub-23282/sub-23282_ses-23282-240625_ecephys.nwb: OK
+2026-12-25 14:11:35,535 [    INFO] [103/129] sub-23282/sub-23282_ses-23282-240630_ecephys.nwb: OK
+2026-12-25 14:11:36,636 [    INFO] [104/129] sub-23282/sub-23282_ses-23282-240627_ecephys.nwb: OK
+2026-12-25 14:11:36,798 [    INFO] [105/129] sub-23282/sub-23282_ses-23282-240701_ecephys.nwb: OK
+2026-12-25 14:11:37,247 [    INFO] [106/129] sub-23282/sub-23282_ses-23282-240626_ecephys.nwb: OK
+2026-12-25 14:11:37,324 [    INFO] [107/129] sub-23282/sub-23282_ses-23282-240624_ecephys.nwb: OK
+2026-12-25 14:11:37,865 [    INFO] [108/129] sub-23282/sub-23282_ses-23282-240623_ecephys.nwb: OK
+2026-12-25 14:11:37,877 [    INFO] [109/129] sub-23282/sub-23282_ses-23282-240629_ecephys.nwb: OK
+2026-12-25 14:11:38,184 [    INFO] [110/129] sub-23282/sub-23282_ses-23282-240621_ecephys.nwb: OK
+2026-12-25 14:11:38,308 [    INFO] [111/129] sub-23282/sub-23282_ses-23282-240622_ecephys.nwb: OK
+2026-12-25 14:11:39,621 [    INFO] [112/129] sub-23282/sub-23282_ses-23282-240628_ecephys.nwb: OK
+2026-12-25 14:11:39,655 [    INFO] [113/129] sub-23280/sub-23280_ses-23280-240521_ecephys.nwb: OK
+2026-12-25 14:11:39,891 [    INFO] [114/129] sub-23280/sub-23280_ses-23280-240602_ecephys.nwb: OK
+2026-12-25 14:11:40,027 [    INFO] [115/129] sub-23280/sub-23280_ses-23280-240527_ecephys.nwb: OK
+2026-12-25 14:11:40,583 [    INFO] [116/129] sub-23280/sub-23280_ses-23280-240524_ecephys.nwb: OK
+2026-12-25 14:11:40,670 [    INFO] [117/129] sub-23280/sub-23280_ses-23280-240529_ecephys.nwb: OK
+2026-12-25 14:11:40,935 [    INFO] [118/129] sub-23280/sub-23280_ses-23280-240522_ecephys.nwb: OK
+2026-12-25 14:11:41,330 [    INFO] [119/129] sub-23280/sub-23280_ses-23280-240518_ecephys.nwb: OK
+2026-12-25 14:11:41,938 [    INFO] [120/129] sub-23280/sub-23280_ses-23280-240601_ecephys.nwb: OK
+2026-12-25 14:11:42,362 [    INFO] [121/129] sub-23280/sub-23280_ses-23280-240523_ecephys.nwb: OK
+2026-12-25 14:11:42,733 [    INFO] [122/129] sub-23280/sub-23280_ses-23280-240526_ecephys.nwb: OK
+2026-12-25 14:11:42,944 [    INFO] [123/129] sub-23280/sub-23280_ses-23280-240528_ecephys.nwb: OK
+2026-12-25 14:11:43,129 [    INFO] [124/129] sub-23280/sub-23280_ses-23280-240516_ecephys.nwb: OK
+2026-12-25 14:11:43,452 [    INFO] [125/129] sub-23280/sub-23280_ses-23280-240531_ecephys.nwb: OK
+2026-12-25 14:11:43,738 [    INFO] [126/129] sub-23280/sub-23280_ses-23280-240519_ecephys.nwb: OK
+2026-12-25 14:11:43,807 [    INFO] [127/129] sub-23280/sub-23280_ses-23280-240525_ecephys.nwb: OK
+2026-12-25 14:11:44,293 [    INFO] [128/129] sub-23280/sub-23280_ses-23280-240520_ecephys.nwb: OK
+2026-12-25 14:11:45,078 [    INFO] [129/129] sub-23280/sub-23280_ses-23280-240530_ecephys.nwb: OK
+2026-12-25 14:11:46,785 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 129
+By severity:
+  INFO: 129
+By validator:
+  dandi: 129
+By standard:
+  DANDI-LAYOUT: 129
+2026-12-25 14:11:46,785 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.10.49Z-3778.log
+2026-12-25 14:11:47,662 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.11.47Z-32906.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
